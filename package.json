@@ -1,0 +1,24 @@
+{
+  "name": "@krtuworks/text-guard",
+  "version": "1.0.0",
+  "description": "Replaces the characters Postgres refuses to store (NUL and lone surrogates) in text and parsed JSON.",
+  "license": "MIT",
+  "author": "Krtuworks LLC",
+  "main": "index.cjs",
+  "types": "index.d.cts",
+  "files": [
+    "index.cjs",
+    "index.d.cts"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krtuworks/text-guard.git"
+  },
+  "keywords": []
+}
